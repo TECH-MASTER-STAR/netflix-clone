@@ -1,0 +1,254 @@
+*{
+padding:0px;
+margin:0px;
+
+}
+.main{
+    background-image:url("assets/images/bg.jpg");
+    height:100vh;
+    width:100%;
+    position: relative;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-size: cover;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction:column;
+
+}
+
+body{
+    background-color: black;
+}
+
+.main .box{
+    height:60vh;
+    width:100%;
+    opacity:0.2;
+    background-color:black;
+    position:absolute;
+    z-index:1;
+}
+nav{
+    
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    width:100%;
+    padding:20px 40px;
+    position:relative;
+    z-index:10;
+    box-sizing:border-box;
+
+}
+nav img{
+background-color:red;
+    width: 114px;
+    position:relative;
+    z-index:10;
+    
+}
+button{
+    position:relative;
+    z-index:10;
+
+}
+.hero{
+ font-family:'Martel Sans', sans-serif;   
+height:100%;
+width:100%;
+display:flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+text-align:center;
+color:white;
+position:relative;
+z-index:10;
+gap:23px;
+padding:23px;
+}
+.hero:first-child{
+font-weight:bolder;
+font-size:48px;
+text-align:center;
+}
+.hero:nth-child(2){
+    font-weight:700;
+    font-size:20px;
+    text-align:center;
+}
+.hero:nth-child(3){
+    font-weight:400;
+    font-size:20px;
+    text-align:center;
+}
+.seperation{
+    height:7px;
+    background-color:rgb(46,44,44);
+}
+.btn{
+    padding:3px 8px;
+    font-weight:bold;
+    background-color:transparent;
+border:1px solid white;
+border-radius:4px;
+color:white;
+cursor:pointer;
+}
+.btn-1{
+color:white;
+background-color:red;
+padding:3px 24px;
+font-size:20px;
+}
+.btn-2{
+color:white;
+background-color:red;
+}
+.input{
+    padding:12px 20px;
+    font-size:16px;
+    border-radius:4px;
+    background-color:rgba(0,0,0,0.4);
+    border:1px solid white;
+    outline:none;
+    border-radius:4px;
+}
+.email-box{
+    display:flex;
+    gap:10px;
+    align-items:center;
+}
+.trending{
+    background-color:black;
+    padding:30px 40px;
+    color:white;
+}
+.trending h2{
+    margin-bottom:20px;
+    font-size:24px;
+}
+.trending-list{
+    display:flex;
+    gap:100px;
+    overflow-x:auto;
+}
+.trend-card{
+    position:relative;
+    min-width:200px;
+    max-width:200px;
+    height:250px;
+    overflow:hidden;
+    border-radius:8px;
+    cursor:pointer;
+}
+.trend-card img{
+width:100%;
+height:100%;
+object-fit:cover;
+border-radius:8px;
+
+}
+.num{
+    position:absolute;
+    bottom:-10px;
+    left:-20px;
+    font-size:120px;
+    font-weight:bold;
+    color:black;
+    z-index:10;
+}
+/* REASONS SECTION */
+.reasons {
+    background-color: black;
+    color: white;
+    padding: 40px;
+    border-top: 8px solid #222;
+    cursor:pointer;
+}
+
+.reasons h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.reasons-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.reason-card {
+    background-color: #1a1a2e;
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.reason-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.reason-card p {
+    font-size: 15px;
+    color: #ccc;
+}
+
+.reason-card img {
+    width: 80px;
+    align-self: flex-end;
+    margin-top: 15px;
+}
+
+/* FAQ SECTION */
+.faq {
+    background-color: black;
+    color: white;
+    padding: 40px;
+    border-top: 8px solid #222;
+    text-align: center;
+}
+
+.faq h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.faq-list {
+    max-width: 700px;
+    margin: auto;
+    cursor:pointer;
+}
+
+.faq-item {
+    background-color: #2d2d2d;
+    margin-bottom: 5px;
+    padding: 18px 20px;
+    cursor: pointer;
+    text-align: left;
+    border-radius: 4px;
+}
+
+.faq-item h3 {
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+}
+
+/* BOTTOM GET STARTED */
+.bottom-start {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.bottom-start p {
+    font-size: 18px;
+    margin-bottom: 15px;
+    justify-content: center;
+
+}
